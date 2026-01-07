@@ -326,18 +326,6 @@ After completing this curriculum:
 
 ---
 
-## What's NOT Covered (Know It Exists)
-
-| Topic | Why skipped |
-|-------|-------------|
-| **epoll/kqueue** | Optimization for scale. Learn when you need 10K+ connections. |
-| **TLS/HTTPS** | Important but orthogonal. Add once you understand unencrypted flow. |
-| **HTTP/2, HTTP/3** | Binary framing, multiplexing, QUIC. Natural next step. |
-| **Load balancing** | Reverse proxy, health checks. Production concern. |
-| **Congestion control** | TCP's AIMD, slow start. Deep TCP internals. |
-
----
-
 ## Final Thought
 
 > "The protocols aren't magic anymore."
